@@ -3,7 +3,7 @@
 
 ***
 ### Using the ECS
-* [Creating Entities](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Entities)
+* [Creating Entities](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Creating-Entities)
 
 * [Creating Components](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Components)
 
