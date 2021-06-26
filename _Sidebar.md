@@ -15,7 +15,7 @@
 ### Finite State Machines
 * [Finite State Machines Tutorial](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Finite-State-Machines)
 
-  * [Transition Considerations](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Transition-Considerations)
+  * [Creating Considerations](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Creating-Considerations)
 
 ***
 ### Method/Function Reference
