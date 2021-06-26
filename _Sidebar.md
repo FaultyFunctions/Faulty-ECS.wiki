@@ -15,4 +15,4 @@
 ### Finite State Machines
 * [Finite State Machines Tutorial](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Finite-State-Machines)
 
-  * [Creating Considerations](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Considerations)
+  * [State Transition Considerations](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Transition-Considerations)
