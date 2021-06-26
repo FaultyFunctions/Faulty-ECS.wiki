@@ -7,7 +7,7 @@
 
 * [Creating Components](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Creating-Components)
 
-* [Creating and Using Systems](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Systems-and-Using-Systems)
+* [Creating and Using Systems](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Creating-and-Using-Systems)
 
 * [Creating Worlds](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Worlds)
 
