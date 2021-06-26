@@ -9,7 +9,7 @@
 
 * [Creating and Using Systems](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Creating-and-Using-Systems)
 
-* [Creating Worlds](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Worlds)
+* [Creating and Using Worlds](https://github.com/FaultyFunctions/Faulty-ECS/wiki/Creating-and-Using-Worlds)
 
 ***
 ### Finite State Machines
