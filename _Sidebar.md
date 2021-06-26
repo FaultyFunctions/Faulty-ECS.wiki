@@ -1,5 +1,5 @@
 ### Introduction
-* [What is an ECS?](https://github.com/FaultyFunctions/Faulty-ECS/wiki/What-is-an-ECS)
+* [What is an ECS?](https://github.com/FaultyFunctions/Faulty-ECS/wiki/What-is-an-ECS%3F)
 
 ***
 ### Using the ECS
