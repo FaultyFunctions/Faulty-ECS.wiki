@@ -13,3 +13,7 @@ Systems are where all or most of the logic of your game lives. Individual system
 
 ### **Worlds**
 There is one more aspect that we need to discuss and that is Worlds. Worlds are objects that spawn certain system managers. So you can imagine having a `world_main_menu` object that spawns system managers which in turn spawns systems that only pertain to the main menu. We wouldn't need to spawn `sys_player_stats` when we're on the main menu, right? By using world objects, you can separate areas of your game that might work entirely differently to each other, and prevent systems from running that shouldn't be running.
+
+## Notes
+* ECS architecture favors composition over inheritance and tries to stay away from Object Oriented Programming concepts. Although, in reality there is some overlap and both have their advantages or disadvantages depending on the situation.
+* See https://github.com/SanderMertens/ecs-faq for more information.
